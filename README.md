@@ -42,12 +42,12 @@ wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blo
 
 Файлы `.dat` содержат правила Xray GeoSite с тегом `RU`. Правило для домена также охватывает его поддомены. Расширенный набор дополнительно включает региональные домены.
 
-## Крутые проекты на основе ru-blocklist
+## ❤️ Полезные проекты
 
 - [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist) — форк с дополненными списками доменов и IP-адресами российских сервисов.
 - [ru-blocklist-adguard](https://github.com/s3ths1/ru-blocklist-adguard) — версия списка для AdGuard. Для использования в AdGuard Home
 
-## Вклад [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist)
+## ❤️ Вклад [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist)
 
 [**@IvanTrifonoff**](https://github.com/IvanTrifonoff) — контрибьютор доменных списков и автор форка [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist). Из его форка были добавлены 50 доменных правил в базовый и расширенный списки, а также полностью на его основе были созданы списки IP-адресов ru-blocklist-ip.
 
