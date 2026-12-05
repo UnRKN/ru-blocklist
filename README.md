@@ -19,65 +19,17 @@
 
 > Вы можете просто скопировать всё содержимое из файлов .txt и вставить в Ваш роутинг / конфиг XRAY, а можете использовать файлы .dat
 
-## Использование файлов .dat :// Скачивание
-
-### Рекомендуемый способ: Использование .dat файлов
-
-#### Скачивание:
-
 ```bash
-# Базовый (без региональных доменов)
-
-wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blocklist-domain.dat
-
-# ⭐ Расширенный (с региональными доменами)
+# ⭐ Скачать расширенный .dat (с региональными доменами типа yandex.kz)
 
 wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blocklist-extended-domain.dat
 ```
 
-### ⚙️ Пример использования (в конфиге XRAY)
+```bash
+# Скачать базовый .dat (без региональных доменов)
 
-#### Пример 1:
-
-Используйте формат `ext:file://` с файлами `.dat` в формате geosite:
-
-```json
-{
-  "routing": {
-    "rules": [
-      {
-        "type": "field",
-        "domain": ["ext:file:///etc/xray/ru-blocklist-extended-domain.dat:RU"],
-        "outboundTag": "block"
-      }
-    ]
-  }
-}
+wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blocklist-domain.dat
 ```
-
-#### Пример 2 (в данном примере файл был скопирован прямо в /root/)
-
-```json
-  "routing": {
-    "rules": [
-      {
-        "type": "field",
-        "domain": [
-          "ext:ru-blocklist-extended-domain.dat:RU"
-        ],
-        "outboundTag": "BLOCK"
-      }
-    ]
-  }
-```
-
-**Формат:** `ext:файл:тег`
-
-- `ext:` — префикс (всегда в нижнем регистре)
-- `файл` — путь к .dat файлу в директории ресурсов
-- `тег` — название тега в файле – `RU`
-
-> Файл хранится в каталоге ресурсов XRay, обычно `/etc/xray/` на Linux или `C:\Program Files\xray\` на Windows.
 
 # 📁 Какие есть файлы?
 
@@ -90,16 +42,14 @@ wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blo
 
 Файлы `.dat` содержат правила Xray GeoSite с тегом `RU`. Правило для домена также охватывает его поддомены. Расширенный набор дополнительно включает региональные домены.
 
-Обновление от 5 декабря 2026 года добавило **67 новых доменных имён** из сетевых запросов Дневника МЭШ, Т-Банка, Яндекс Карт и Яндекс Почты. В списки входят хосты API, CDN и сторонних служб, которые встречались в записях. IP-адреса и адреса без доменной зоны исключены.
+## Крутые проекты на основе ru-blocklist
 
-## Проекты на основе ru-blocklist
+- [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist) — форк с дополненными списками доменов и IP-адресами российских сервисов.
+- [ru-blocklist-adguard](https://github.com/s3ths1/ru-blocklist-adguard) — версия списка для AdGuard. Для использования в AdGuard Home
 
-- [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist) — форк со списками доменов и IP-адресов российских сервисов.
-- [ru-blocklist-adguard](https://github.com/s3ths1/ru-blocklist-adguard) — версия списка для AdGuard.
+## Вклад [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist)
 
-## Вклад из ru-brownlist
-
-[**@IvanTrifonoff**](https://github.com/IvanTrifonoff) — контрибьютор доменных списков и автор форка [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist). Сверка с его форком добавила 50 доменных правил в базовый и расширенный списки.
+[**@IvanTrifonoff**](https://github.com/IvanTrifonoff) — контрибьютор доменных списков и автор форка [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist). Из его форка были добавлены 50 доменных правил в базовый и расширенный списки, а также полностью на его основе были созданы списки IP-адресов ru-blocklist-ip.
 
 Исходные файлы в ревизии [`f5330b5`](https://github.com/IvanTrifonoff/ru-brownlist/commit/f5330b592be980d891a42a0cf2d1e4ddd12170dc): [домены](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-domain.txt) и [IP-адреса](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-ip.txt).
 
