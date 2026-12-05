@@ -49,11 +49,27 @@ wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blo
 
 ## ❤️ Вклад [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist)
 
-[**@IvanTrifonoff**](https://github.com/IvanTrifonoff) — контрибьютор доменных списков и автор форка [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist). Из его форка были добавлены 50 доменных правил в базовый и расширенный списки, а также полностью на его основе были созданы списки IP-адресов ru-blocklist-ip.
+[**@IvanTrifonoff**](https://github.com/IvanTrifonoff) — контрибьютор доменных списков и автор форка [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist). Из его форка были добавлены 50 доменных правил в базовый и расширенный списки, а также 80 IP-адресов в `ru-blocklist-ip.txt`.
 
 Исходные файлы в ревизии [`f5330b5`](https://github.com/IvanTrifonoff/ru-brownlist/commit/f5330b592be980d891a42a0cf2d1e4ddd12170dc): [домены](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-domain.txt) и [IP-адреса](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-ip.txt).
 
-[`ru-blocklist-ip.txt`](ru-blocklist-ip.txt) содержит 80 уникальных публичных IP-адресов из списка Ивана Трифонова (78 IPv4 и 2 IPv6). В файле по одному адресу на строку. Адреса можно использовать в поле `ip` правил маршрутизации Xray. Сведения о провайдерах и пометки о проверке доступны в исходном списке.
+## IP-адреса для маршрутизации
+
+[`ru-blocklist-ip.txt`](ru-blocklist-ip.txt) содержит 91 уникальный публичный адрес (89 IPv4 и 2 IPv6). В файле по одному адресу на строку. Адреса можно использовать в поле `ip` правил маршрутизации Xray.
+
+- **80 адресов** (78 IPv4 и 2 IPv6) взяты из [ru-brownlist Ивана Трифонова, ревизия `f5330b5`](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-ip.txt). Сведения о провайдерах и пометки о проверке доступны в исходном списке.
+- **11 IPv4-адресов** получены 5 декабря 2026 года из записей `A` доменов, уже входящих в ru-blocklist. Каждый адрес присутствовал в ответах обоих резолверов DNS-over-HTTPS, [Google Public DNS](https://dns.google/) и [Cloudflare](https://cloudflare-dns.com/). DNS-ответы могут меняться со временем и отличаться в разных сетях.
+
+| Домен | Добавленные IPv4-адреса |
+| --- | --- |
+| `mos.ru` | `94.79.51.135` |
+| `mosreg.ru` | `185.169.155.145` |
+| `nalog.gov.ru` | `195.208.66.236` |
+| `pochta.ru` | `212.164.140.129`, `212.164.140.151`, `212.164.140.153` |
+| `sberbank.ru` | `84.252.149.206` |
+| `tbank.ru` | `132.243.177.54` |
+| `tinkoff.ru` | `178.130.128.27` |
+| `vtb.ru` | `195.242.82.13`, `195.242.83.13` |
 
 <div align="center">
 created by UnRKN, Grok, Claude & Codex with ❤️
