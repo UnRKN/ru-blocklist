@@ -35,12 +35,24 @@ wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blo
 
 | Файлы | Набор | Доменов | Формат TXT |
 | --- | --- | ---: | --- |
-| `ru-blocklist.txt`, `ru-blocklist.dat` | Базовый | 597 | `example.ru` |
-| `ru-blocklist-domain.txt`, `ru-blocklist-domain.dat` | Базовый | 597 | `domain:example.ru` |
-| `ru-blocklist-ext.txt`, `ru-blocklist-ext.dat` | Расширенный | 715 | `example.ru` |
-| `ru-blocklist-extended-domain.txt`, `ru-blocklist-extended-domain.dat` | Расширенный | 715 | `domain:example.ru` |
+| `ru-blocklist.txt`, `ru-blocklist.dat` | Базовый | 1077 | `example.ru` |
+| `ru-blocklist-domain.txt`, `ru-blocklist-domain.dat` | Базовый | 1077 | `domain:example.ru` |
+| `ru-blocklist-ext.txt`, `ru-blocklist-ext.dat` | Расширенный | 1526 | `example.ru` |
+| `ru-blocklist-extended-domain.txt`, `ru-blocklist-extended-domain.dat` | Расширенный | 1526 | `domain:example.ru` |
 
 Файлы `.dat` содержат правила Xray GeoSite с тегом `RU`. Правило для домена также охватывает его поддомены. Расширенный набор дополнительно включает региональные домены.
+
+## Источники пополнения доменов
+
+5 декабря 2026 года добавили 480 правил в базовый набор и 811 в расширенный. Новые правила, уже покрытые существующим доменным суффиксом, пропущены. Из внешних GeoSite-списков взяты доменные суффиксы. Правила точного совпадения и регулярные выражения не переносились.
+
+| Источник и ревизия | Базовый | Расширенный |
+| --- | ---: | ---: |
+| `v2fly/domain-list-community` · [банки](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/category-bank-ru), [Сбер](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/sberbank), [Т-Банк](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/tbank-ru), [госресурсы](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/category-gov-ru) · [лицензия MIT](LICENSE-v2fly) | 385 | 714 |
+| `farestz/whitelists` · [собственные дополнения `lists/domains-custom.txt`](https://github.com/farestz/whitelists/blob/7cdff63d279ceb75fe8b10b23368e7530526ebea/lists/domains-custom.txt) | 24 | 24 |
+| `kirilllavrov/RU-domain-list-for-whitelist` · [файлы отдельных сервисов в `domains/ru/`](https://github.com/kirilllavrov/RU-domain-list-for-whitelist/tree/a4b4b032ce362c65c895546e826b720aa639709c/domains/ru) | 71 | 73 |
+
+Разница между наборами в этом обновлении — 331 дополнительное правило из списков госресурсов. HAR-захваты Дневника МЭШ, Т-Банка, Яндекс Карт и Яндекс Почты тоже сверены. Подходящие хосты из них уже покрыты списками. В `ru-brownlist` после ранее проверенной ревизии `f5330b5` новых изменений не было.
 
 ## ❤️ Полезные проекты
 
