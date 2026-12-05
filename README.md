@@ -92,6 +92,11 @@ wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blo
 
 Обновление от 5 декабря 2026 года добавило **67 новых доменных имён** из сетевых запросов Дневника МЭШ, Т-Банка, Яндекс Карт и Яндекс Почты. В списки входят хосты API, CDN и сторонних служб, которые встречались в записях. IP-адреса и адреса без доменной зоны исключены.
 
+## Проекты на основе ru-blocklist
+
+- [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist) — форк со списками доменов и IP-адресов российских сервисов.
+- [ru-blocklist-adguard](https://github.com/s3ths1/ru-blocklist-adguard) — версия списка для AdGuard.
+
 ## Вклад из ru-brownlist
 
 [**@IvanTrifonoff**](https://github.com/IvanTrifonoff) — контрибьютор доменных списков и автор форка [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist). Сверка с его форком добавила 50 доменных правил в базовый и расширенный списки.
