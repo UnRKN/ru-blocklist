@@ -81,17 +81,16 @@ wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blo
 
 # 📁 Какие есть файлы?
 
-| **Файл**                           | **Описание**                                                        | **Региональные домены** | **Перед каждым доменом есть "domain:"** |
-| ---------------------------------- | ------------------------------------------------------------------- | ----------------------- | --------------------------------------- |
-| ru-blocklist-domain.`dat`          | Есть только основные домены, нет региональных (вроде yandex.**kz**) | ❌                       | ✅                                       |
-| ru-blocklist-domain.`txt`          | Есть только основные домены, нет региональных (вроде yandex.**kz**) | ❌                       | ✅                                       |
-| ru-blocklist.`dat`                 | Есть только основные домены, нет региональных (вроде yandex.**kz**) | ❌                       | ❌                                       |
-| ru-blocklist.`txt`                 | Есть только основные домены, нет региональных (вроде yandex.**kz**) | ❌                       | ❌                                       |
-| ru-blocklist-extended-domain.`dat` | Есть основные домены и региональные (вроде yandex.**kz**)           | ✅                       | ✅                                       |
-| ru-blocklist-extended-domain.`txt` | Есть основные домены и региональные (вроде yandex.**kz**)           | ✅                       | ✅                                       |
-| ru-blocklist-ext.`dat`             | Есть основные домены и региональные (вроде yandex.**kz**)           | ✅                       | ❌                                       |
-| ru-blocklist-ext.`txt`             | Есть основные домены и региональные (вроде yandex.**kz**)           | ✅                       | ❌                                       |
+| Файлы | Набор | Доменов | Формат TXT |
+| --- | --- | ---: | --- |
+| `ru-blocklist.txt`, `ru-blocklist.dat` | Базовый | 547 | `example.ru` |
+| `ru-blocklist-domain.txt`, `ru-blocklist-domain.dat` | Базовый | 547 | `domain:example.ru` |
+| `ru-blocklist-ext.txt`, `ru-blocklist-ext.dat` | Расширенный | 665 | `example.ru` |
+| `ru-blocklist-extended-domain.txt`, `ru-blocklist-extended-domain.dat` | Расширенный | 665 | `domain:example.ru` |
 
+Файлы `.dat` содержат правила Xray GeoSite с тегом `RU`. Правило для домена также охватывает его поддомены. Расширенный набор дополнительно включает региональные домены.
+
+Обновление от 5 декабря 2026 года добавило **67 новых доменных имён** из сетевых запросов Дневника МЭШ, Т-Банка, Яндекс Карт и Яндекс Почты. В списки входят хосты API, CDN и сторонних служб, которые встречались в записях. IP-адреса и адреса без доменной зоны исключены.
 
 <div align="center">
 created by UnRKN, Grok, Claude & Codex with ❤️
