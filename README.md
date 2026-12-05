@@ -83,14 +83,20 @@ wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blo
 
 | Файлы | Набор | Доменов | Формат TXT |
 | --- | --- | ---: | --- |
-| `ru-blocklist.txt`, `ru-blocklist.dat` | Базовый | 547 | `example.ru` |
-| `ru-blocklist-domain.txt`, `ru-blocklist-domain.dat` | Базовый | 547 | `domain:example.ru` |
-| `ru-blocklist-ext.txt`, `ru-blocklist-ext.dat` | Расширенный | 665 | `example.ru` |
-| `ru-blocklist-extended-domain.txt`, `ru-blocklist-extended-domain.dat` | Расширенный | 665 | `domain:example.ru` |
+| `ru-blocklist.txt`, `ru-blocklist.dat` | Базовый | 597 | `example.ru` |
+| `ru-blocklist-domain.txt`, `ru-blocklist-domain.dat` | Базовый | 597 | `domain:example.ru` |
+| `ru-blocklist-ext.txt`, `ru-blocklist-ext.dat` | Расширенный | 715 | `example.ru` |
+| `ru-blocklist-extended-domain.txt`, `ru-blocklist-extended-domain.dat` | Расширенный | 715 | `domain:example.ru` |
 
 Файлы `.dat` содержат правила Xray GeoSite с тегом `RU`. Правило для домена также охватывает его поддомены. Расширенный набор дополнительно включает региональные домены.
 
 Обновление от 5 декабря 2026 года добавило **67 новых доменных имён** из сетевых запросов Дневника МЭШ, Т-Банка, Яндекс Карт и Яндекс Почты. В списки входят хосты API, CDN и сторонних служб, которые встречались в записях. IP-адреса и адреса без доменной зоны исключены.
+
+## Вклад из ru-brownlist
+
+[**@IvanTrifonoff**](https://github.com/IvanTrifonoff) — контрибьютор доменных списков и автор форка [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist). Сверка с его форком добавила 50 доменных правил в базовый и расширенный списки.
+
+Исходные файлы в ревизии [`f5330b5`](https://github.com/IvanTrifonoff/ru-brownlist/commit/f5330b592be980d891a42a0cf2d1e4ddd12170dc): [домены](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-domain.txt) и [IP-адреса](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-ip.txt). Список IP-адресов ведётся в форке отдельно.
 
 <div align="center">
 created by UnRKN, Grok, Claude & Codex with ❤️
