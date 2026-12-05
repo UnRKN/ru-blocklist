@@ -96,7 +96,9 @@ wget https://raw.githubusercontent.com/UnRKN/ru-blocklist/refs/heads/main/ru-blo
 
 [**@IvanTrifonoff**](https://github.com/IvanTrifonoff) — контрибьютор доменных списков и автор форка [ru-brownlist](https://github.com/IvanTrifonoff/ru-brownlist). Сверка с его форком добавила 50 доменных правил в базовый и расширенный списки.
 
-Исходные файлы в ревизии [`f5330b5`](https://github.com/IvanTrifonoff/ru-brownlist/commit/f5330b592be980d891a42a0cf2d1e4ddd12170dc): [домены](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-domain.txt) и [IP-адреса](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-ip.txt). Список IP-адресов ведётся в форке отдельно.
+Исходные файлы в ревизии [`f5330b5`](https://github.com/IvanTrifonoff/ru-brownlist/commit/f5330b592be980d891a42a0cf2d1e4ddd12170dc): [домены](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-domain.txt) и [IP-адреса](https://github.com/IvanTrifonoff/ru-brownlist/blob/f5330b592be980d891a42a0cf2d1e4ddd12170dc/ru-brownlist-ip.txt).
+
+[`ru-blocklist-ip.txt`](ru-blocklist-ip.txt) содержит 80 уникальных публичных IP-адресов из списка Ивана Трифонова (78 IPv4 и 2 IPv6). В файле по одному адресу на строку. Адреса можно использовать в поле `ip` правил маршрутизации Xray. Сведения о провайдерах и пометки о проверке доступны в исходном списке.
 
 <div align="center">
 created by UnRKN, Grok, Claude & Codex with ❤️
